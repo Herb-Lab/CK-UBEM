@@ -1,0 +1,59 @@
+{
+  "steps": [
+    {
+      "measure_dir_name": "add_ems_emissions_reporting", 
+      "arguments": {
+        "annual_historical_year": "2019", 
+        "hourly_historical_year": "2019", 
+        "future_subregion": "NEWEc", 
+        "hourly_historical_subregion": "New England", 
+        "annual_historical_subregion": "NEWE", 
+        "future_year": "2026"
+      }
+    }, 
+    {
+      "measure_dir_name": "add_ev_load", 
+      "arguments": {
+        "delay_type": "Min Delay", 
+        "chg_station_type": "Typical Work", 
+        "ev_use_model_occupancy": true, 
+        "charge_behavior": "Business as Usual", 
+        "ev_percent": 0.0
+      }
+    }, 
+    {
+      "measure_dir_name": "inject_idf", 
+      "arguments": {
+        "source_idf_path": "D:\\simulation\\10_building_demo\\simulation\\mappers\\inject.idf"
+      }
+    }, 
+    {
+      "measure_dir_name": "default_feature_reports", 
+      "arguments": {
+        "feature_type": null, 
+        "feature_location": null, 
+        "feature_id": null, 
+        "feature_name": null
+      }
+    }, 
+    {
+      "measure_dir_name": "export_time_series_modelica", 
+      "arguments": {
+        "__SKIP__": false
+      }
+    }, 
+    {
+      "measure_dir_name": "export_modelica_loads", 
+      "arguments": {
+        "__SKIP__": false
+      }
+    }
+  ], 
+  "measure_paths": [
+    "C:\\Program Files\\ladybug_tools\\resources\\measures", 
+    "C:\\URBANopt-cli-1.4.0-rc1\\gems\\ruby\\3.2.0\\gems\\openstudio-common-measures-gem-0.13.0\\lib\\measures"
+  ], 
+  "name": null, 
+  "description": null, 
+  "weather_file": "D:\\simulation\\10_building_demo\\weather file\\USA_MA_Worcester.Rgnl.AP.725100_TMY3.epw"
+}

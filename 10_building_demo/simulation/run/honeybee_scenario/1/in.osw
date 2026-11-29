@@ -1,0 +1,74 @@
+{
+  "steps": [
+    {
+      "measure_dir_name": "add_ems_emissions_reporting",
+      "arguments": {
+        "annual_historical_year": "2019",
+        "hourly_historical_year": "2019",
+        "future_subregion": "NEWEc",
+        "hourly_historical_subregion": "New England",
+        "annual_historical_subregion": "NEWE",
+        "future_year": "2026"
+      }
+    },
+    {
+      "measure_dir_name": "add_ev_load",
+      "arguments": {
+        "delay_type": "Min Delay",
+        "chg_station_type": "Typical Work",
+        "ev_use_model_occupancy": true,
+        "charge_behavior": "Business as Usual",
+        "ev_percent": 0.0
+      }
+    },
+    {
+      "measure_dir_name": "inject_idf",
+      "arguments": {
+        "source_idf_path": "D:\\simulation\\10_building_demo\\simulation\\mappers\\inject.idf"
+      }
+    },
+    {
+      "measure_dir_name": "default_feature_reports",
+      "arguments": {
+        "feature_type": "Building",
+        "feature_location": "[-71.87661356837854, 42.26729713311476]",
+        "feature_id": "1",
+        "feature_name": "1"
+      }
+    },
+    {
+      "measure_dir_name": "export_time_series_modelica",
+      "arguments": {
+        "__SKIP__": false
+      }
+    },
+    {
+      "measure_dir_name": "export_modelica_loads",
+      "arguments": {
+        "__SKIP__": false
+      }
+    }
+  ],
+  "measure_paths": [
+    "C:\\Program Files\\ladybug_tools\\resources\\measures",
+    "C:\\URBANopt-cli-1.4.0-rc1\\gems\\ruby\\3.2.0\\gems\\openstudio-common-measures-gem-0.13.0\\lib\\measures",
+    "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-common-measures-0.12.3/lib/measures",
+    "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-model-articulation-0.12.2/lib/measures",
+    "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/urbanopt-reporting-1.2.0/lib/measures",
+    "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/openstudio-extension-0.9.7/lib/measures",
+    "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-geojson-1.3.0/lib/measures",
+    "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-reopt-1.4.0/lib/measures",
+    "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-scenario-1.3.0/lib/measures"
+  ],
+  "name": "1",
+  "description": "1",
+  "weather_file": "D:\\simulation\\10_building_demo\\weather file\\USA_MA_Worcester.Rgnl.AP.725100_TMY3.epw",
+  "file_paths": [
+    "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-common-measures-0.12.3/lib/files",
+    "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-model-articulation-0.12.2/lib/files",
+    "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/openstudio-extension-0.9.7/lib/files",
+    "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-reopt-1.4.0/lib/files"
+  ],
+  "seed_file": "D:\\simulation\\10_building_demo\\simulation\\osm\\1.osm",
+  "run_directory": "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1"
+}

@@ -1,0 +1,753 @@
+{
+   "completed_at" : "20261129T063807Z",
+   "completed_status" : "Success",
+   "current_step" : 6,
+   "description" : "1",
+   "eplusout_err" : "Program Version,EnergyPlus, Version 25.2.0-cf7368216c, YMD=2026.11.29 01:37,\n   ** Warning ** Timestep: Requested number (1) is less than the suggested minimum of 4.\n   **   ~~~   ** Please see entry for Timestep in Input/Output Reference for discussion of considerations.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = APARTMENTMIDRISE APT_DHW_SCH_SMRDSN\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = APARTMENTMIDRISE APT_DHW_SCH_WNTRDSN\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = APARTMENTMIDRISE LTG_APT_SCH_SMRDSN\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = APARTMENTMIDRISE LTG_APT_SCH_WNTRDSN\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = SCHEDULE DAY 1\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = SCHEDULE DAY 10\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = SCHEDULE DAY 2\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = SCHEDULE DAY 8\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval = SCHEDULE DAY 9\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Year = 0 HOT WATER SENSIBLE FRACTION\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Year = 0.05 HOT WATER LATENT FRACTION\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ** Warning ** ProcessScheduleInput: Schedule:Year = EV DC FAST CHARGING POWER DRAW\n   **   ~~~   ** Schedule Type Limits Name is empty.\n   **   ~~~   ** Schedule will not be validated.\n   ************* Beginning Zone Sizing Calculations\n   ** Warning ** Weather file location will be used rather than entered (IDF) Location object.\n   **   ~~~   ** ..Location object=SITE 1\n   **   ~~~   ** ..Weather File Location=Worcester Rgnl AP MA USA TMY3 WMO#=725100\n   **   ~~~   ** ..due to location differences, Latitude difference=[42.27] degrees, Longitude difference=[71.88] degrees.\n   **   ~~~   ** ..Time Zone difference=[5.0] hour(s), Elevation difference=[30000.00] percent, [300.00] meters.\n   ** Warning ** GetHTSurfaceData: Surfaces with interface to Ground found but no \"Ground Temperatures\" were input.\n   **   ~~~   ** Found first in surface=GROUND_1_FLOOR1_ROOM1..FACE0\n   **   ~~~   ** Defaults, constant throughout the year of (18.0) will be used.\n   ** Warning ** CheckUsedConstructions: There are 20 nominally unused constructions in input.\n   **   ~~~   ** For explicit details on each unused construction, use Output:Diagnostics,DisplayExtraWarnings;\n   ************* Beginning Plant Sizing Calculations\n   ** Warning ** Meter:Custom=\"HEATREJECTION:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATREJECTION:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATREJECTION:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATREJECTION:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATREJECTION:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATREJECTION:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATREJECTION:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATREJECTION:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATREJECTION:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATREJECTION:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATREJECTION:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATREJECTION:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATREJECTION:OTHERFUELS\", no items assigned \n   **   ~~~   ** ...will not be shown with the Meter results. This may be caused by a Meter:Custom being assigned to another Meter:Custom.\n   ** Warning ** Meter:Custom=\"HEATING:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATING:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATING:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATING:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATING:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATING:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATING:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATING:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATING:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATING:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATING:OTHERFUELS\", invalid Output Variable or Meter Name=\"HEATING:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"HEATING:OTHERFUELS\", no items assigned \n   **   ~~~   ** ...will not be shown with the Meter results. This may be caused by a Meter:Custom being assigned to another Meter:Custom.\n   ** Warning ** Meter:Custom=\"WATERSYSTEMS:OTHERFUELS\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"WATERSYSTEMS:OTHERFUELS\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"WATERSYSTEMS:OTHERFUELS\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"WATERSYSTEMS:OTHERFUELS\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"WATERSYSTEMS:OTHERFUELS\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"WATERSYSTEMS:OTHERFUELS\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"WATERSYSTEMS:OTHERFUELS\", no items assigned \n   **   ~~~   ** ...will not be shown with the Meter results. This may be caused by a Meter:Custom being assigned to another Meter:Custom.\n   ** Warning ** Meter:Custom=\"INTERIOREQUIPMENT:OTHERFUELS\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"INTERIOREQUIPMENT:OTHERFUELS\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"INTERIOREQUIPMENT:OTHERFUELS\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"INTERIOREQUIPMENT:OTHERFUELS\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"INTERIOREQUIPMENT:OTHERFUELS\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"INTERIOREQUIPMENT:OTHERFUELS\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"INTERIOREQUIPMENT:OTHERFUELS\", no items assigned \n   **   ~~~   ** ...will not be shown with the Meter results. This may be caused by a Meter:Custom being assigned to another Meter:Custom.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATREJECTION:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATREJECTION:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATREJECTION:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATREJECTION:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATREJECTION:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATREJECTION:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATING:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATING:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATING:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATING:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATING:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"HEATING:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"WATERSYSTEMS:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:GASOLINE\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:DIESEL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:COAL\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:FUELOILNO1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:OTHERFUEL1\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", invalid Output Variable or Meter Name=\"INTERIOREQUIPMENT:STEAM\".\n   **   ~~~   ** ...will not be shown with the Meter results.\n   ** Warning ** Meter:Custom=\"OTHERFUELS:FACILITY\", no items assigned \n   **   ~~~   ** ...will not be shown with the Meter results. This may be caused by a Meter:Custom being assigned to another Meter:Custom.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIORLIGHTS:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIORLIGHTS:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIORLIGHTS:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIORLIGHTS:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIORLIGHTS:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIORLIGHTS:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIORLIGHTS:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTS:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIOREQUIPMENT:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIOREQUIPMENT:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIOREQUIPMENT:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIOREQUIPMENT:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIOREQUIPMENT:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIOREQUIPMENT:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIOREQUIPMENT:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PUMPS:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PUMPS:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PUMPS:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PUMPS:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PUMPS:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PUMPS:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PUMPS:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HUMIDIFIER:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATRECOVERY:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"REFRIGERATION:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:FUELOILNO2\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:PROPANE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:DISTRICTCOOLING\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:DISTRICTHEATINGSTEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:DISTRICTHEATINGWATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GENERATORS:WATER\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FUELOILNO2:FACILITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"PROPANE:FACILITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"DISTRICTCOOLING:FACILITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"DISTRICTHEATINGSTEAM:FACILITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:GASOLINE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:DIESEL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:COAL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:FUELOILNO1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:OTHERFUEL1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:STEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATREJECTION:OTHERFUELS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:GASOLINE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:DIESEL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:COAL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:FUELOILNO1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:OTHERFUEL1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:STEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"HEATING:OTHERFUELS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:GASOLINE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:DIESEL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:COAL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:FUELOILNO1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:OTHERFUEL1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:STEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"WATERSYSTEMS:OTHERFUELS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:GASOLINE\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:DIESEL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:COAL\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:FUELOILNO1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:OTHERFUEL1\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:STEAM\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"INTERIOREQUIPMENT:OTHERFUELS\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"OTHERFUELS:FACILITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"COOLING:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"FANS:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTING:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GAS:FACILITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"EXTERIORLIGHTING:ELECTRICITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"GAS:FACILITY\" - not found.\n   ** Warning ** Output:Meter: invalid Key Name=\"DISTRICTCOOLING:FACILITY\" - not found.\n   ** Warning ** Output:Meter:MeterFileOnly requested for \"Electricity:Facility\" (TimeStep), already on \"Output:Meter\". Will report to both eplusout.eso and eplusout.mtr\n   ** Warning ** Output:Meter:MeterFileOnly: invalid Key Name=\"ELECTRICITYPRODUCED:FACILITY\" - not found.\n   ** Warning ** Output:Meter:MeterFileOnly requested for \"NaturalGas:Facility\" (TimeStep), already on \"Output:Meter\". Will report to both eplusout.eso and eplusout.mtr\n   ** Warning ** Output:Meter:MeterFileOnly: invalid Key Name=\"DISTRICTCOOLING:FACILITY\" - not found.\n   ** Warning ** Output:Meter:MeterFileOnly: invalid Key Name=\"DISTRICTHEATINGSTEAM:FACILITY\" - not found.\n   ** Warning ** Output:Meter:MeterFileOnly requested for \"DistrictHeatingWater:Facility\" (TimeStep), already on \"Output:Meter\". Will report to both eplusout.eso and eplusout.mtr\n   ** Warning ** Output:Meter:MeterFileOnly: invalid Key Name=\"PROPANE:FACILITY\" - not found.\n   ** Warning ** Output:Meter:MeterFileOnly: invalid Key Name=\"FUELOILNO2:FACILITY\" - not found.\n   ** Warning ** Output:Meter:MeterFileOnly requested for \"Heating:NaturalGas\" (TimeStep), already on \"Output:Meter\". Will report to both eplusout.eso and eplusout.mtr\n   ** Warning ** Output:Meter:MeterFileOnly: invalid Key Name=\"COOLING:NATURALGAS\" - not found.\n   ** Warning ** Output:Meter:MeterFileOnly requested for \"Electricity:Facility\" (TimeStep), already on \"Output:Meter\". Will report to both eplusout.eso and eplusout.mtr\n   ************* Testing Individual Branch Integrity\n   ************* All Branches passed integrity testing\n   ************* Testing Individual Supply Air Path Integrity\n   ************* All Supply Air Paths passed integrity testing\n   ************* Testing Individual Return Air Path Integrity\n   ************* All Return Air Paths passed integrity testing\n   ************* No node connection errors were found.\n   ************* Beginning Simulation\n   ** Warning ** CalcEquipmentFlowRates: \"2019::MIDRISEAPARTMENT::APARTMENT_SHW..GROUND_1_FLOOR1_ROOM1\" - Target water temperature is greater than the hot water temperature by (7.11E-015 C)\n   **   ~~~   **  Environment=RUN PERIOD 1, at Simulation time=01/01 00:00 - 01:00\n   **   ~~~   ** ...target water temperature     = 60.00 C\n   **   ~~~   ** ...hot water temperature        = 60.00 C\n   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.\n   ** Warning ** CalcEquipmentFlowRates: \"2019::MIDRISEAPARTMENT::APARTMENT_SHW..1_FLOOR1_ROOM1\" - Target water temperature is greater than the hot water temperature by (7.11E-015 C)\n   **   ~~~   **  Environment=RUN PERIOD 1, at Simulation time=01/01 00:00 - 01:00\n   **   ~~~   ** ...target water temperature     = 60.00 C\n   **   ~~~   ** ...hot water temperature        = 60.00 C\n   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.\n   ** Warning ** Processing Monthly Tabular Reports: Variable names not valid for this simulation\n   **   ~~~   ** ...use Output:Diagnostics,DisplayExtraWarnings; to show more details on individual variables.\n   ** Warning ** Temperature out of range [-100. to 200.] (PsyPsatFnTemp)\n   **   ~~~   **  Routine=PsyTwbFnTdbWPb, Environment=RUN PERIOD 1, at Simulation time=03/23 12:00 - 13:00\n   **   ~~~   **  Input Temperature=-231.96\n   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= \"U.S. AVG  COMMERCIAL-ELECTRICITY\" has no energy cost. \n   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.\n   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= \"U.S. AVG  COMMERCIAL-DISTILLATE OIL\" has no energy cost. \n   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.\n   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= \"U.S. AVG  COMMERCIAL-RESIDUAL OIL\" has no energy cost. \n   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.\n   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= \"U.S. AVG  COMMERCIAL-NATURAL GAS\" has no energy cost. \n   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.\n   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= \"U.S. AVG  COMMERCIAL-COAL\" has no energy cost. \n   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.\n   ************* Simulation Error Summary *************\n   ** Warning ** The following Report Variables were requested but not generated -- check.rdd file\n   **   ~~~   ** Either the IDF did not contain these elements, the variable name is misspelled,\n   **   ~~~   ** or the requested variable is an advanced output which requires Output : Diagnostics, DisplayAdvancedReportVariables;\n   ************* Key=*, VarName=AFN ZONE INFILTRATION SENSIBLE HEAT GAIN ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=CHILLER HEATER SYSTEM HEATING ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=COOLING COIL ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=COOLING COIL WATER HEATING ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=COOLING TOWER FAN ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=DISTRICT COOLING WATER ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=DISTRICT HEATING WATER ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=EVAPORATIVE COOLER ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=AFN ZONE INFILTRATION SENSIBLE HEAT LOSS ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=FAN ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=GENERATOR PRODUCED DC ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=HEAT PUMP ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=HEATING COIL ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=HEATING COIL NATURALGAS ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=HEATING COIL TOTAL HEATING ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=HOT_WATER_LOOP_CENTRAL_AIR_SOURCE_HEAT_PUMP ELECTRICITY CONSUMPTION, Frequency=Hourly\n   ************* Key=*, VarName=HOT_WATER_LOOP_SUPPLEMENTAL_AIR_SOURCE_HEAT_PUMP ELECTRICITY CONSUMPTION, Frequency=Hourly\n   ************* Key=*, VarName=HUMIDIFIER ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=AFN ZONE VENTILATION SENSIBLE HEAT GAIN ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=VRF HEAT PUMP COOLING ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=VRF HEAT PUMP CRANKCASE HEATER ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=VRF HEAT PUMP DEFROST ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=VRF HEAT PUMP HEATING ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=WATER HEATER ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=WATER HEATER NATURALGAS ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=AFN ZONE VENTILATION SENSIBLE HEAT LOSS ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE GAS EQUIPMENT NATURALGAS ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE IDEAL LOADS SUPPLY AIR TOTAL COOLING ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE IDEAL LOADS SUPPLY AIR TOTAL HEATING ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE IDEAL LOADS ZONE TOTAL COOLING ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE IDEAL LOADS ZONE TOTAL HEATING ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=BASEBOARD ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE OTHER EQUIPMENT LOST HEAT ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE OTHER EQUIPMENT TOTAL HEATING ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE VRF AIR TERMINAL COOLING ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE VRF AIR TERMINAL HEATING ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE VENTILATION FAN ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE VENTILATION LATENT HEAT GAIN ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=BOILER ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE VENTILATION LATENT HEAT LOSS ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT GAIN ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT LOSS ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=ZONE WINDOWS TOTAL TRANSMITTED SOLAR RADIATION ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=CHILLER ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=CHILLER HEATER SYSTEM COOLING ELECTRICITY ENERGY, Frequency=Hourly\n   ************* Key=*, VarName=DISTRICT COOLING WATER RATE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT HEATING WATER RATE, Frequency=TimeStep\n   ************* Key=*, VarName=HEATING COIL HEATING RATE, Frequency=Hourly\n   ************* Key=*, VarName=DISTRICT COOLING CHILLED WATER RATE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT COOLING MASS FLOW RATE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT COOLING INLET TEMPERATURE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT COOLING OUTLET TEMPERATURE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT HEATING HOT WATER RATE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT HEATING MASS FLOW RATE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT HEATING INLET TEMPERATURE, Frequency=TimeStep\n   ************* Key=*, VarName=DISTRICT HEATING OUTLET TEMPERATURE, Frequency=TimeStep\n   ************* Key=*, VarName=COOLING COIL TOTAL COOLING RATE, Frequency=TimeStep\n   ************* Key=*, VarName=HEATING COIL HEATING RATE, Frequency=TimeStep\n   ************* Key=*, VarName=EXTERIOREQUIPMENT:ELECTRICITY, Frequency=TimeStep\n   ************* Key=*, VarName=ICE THERMAL STORAGE END FRACTION, Frequency=TimeStep\n   ************* Key=*, VarName=COOLING COIL ICE THERMAL STORAGE END FRACTION, Frequency=TimeStep\n   ************* There are 4 unused schedules in input.\n   ************* There are 12 unused day schedules in input.\n   ************* Use Output:Diagnostics,DisplayUnusedSchedules; to see them.\n   *************\n   ************* ===== Recurring Error Summary =====\n   ************* The following recurring error messages occurred.\n   *************\n   *************  ** Warning ** \"2019::MIDRISEAPARTMENT::APARTMENT_SHW..GROUND_1_FLOOR1_ROOM1\" - Target water temperature should be less than or equal to the hot water temperature error continues...\n   *************  **   ~~~   **   This error occurred 209359 total times;\n   *************  **   ~~~   **   during Warmup 0 times;\n   *************  **   ~~~   **   during Sizing 0 times.\n   *************  **   ~~~   **   Max=0.000034  Min=0.000000\n   *************\n   *************  ** Warning ** \"2019::MIDRISEAPARTMENT::APARTMENT_SHW..1_FLOOR1_ROOM1\" - Target water temperature should be less than or equal to the hot water temperature error continues...\n   *************  **   ~~~   **   This error occurred 209359 total times;\n   *************  **   ~~~   **   during Warmup 0 times;\n   *************  **   ~~~   **   during Sizing 0 times.\n   *************  **   ~~~   **   Max=0.000034  Min=0.000000\n   *************\n   *************  ** Warning ** Temperature out of range [-100. to 200.] (PsyPsatFnTemp)\n   *************  **   ~~~   **   This error occurred 1 total times;\n   *************  **   ~~~   **   during Warmup 0 times;\n   *************  **   ~~~   **   during Sizing 0 times.\n   *************  **   ~~~   **   Max=-231.963089 C  Min=-231.963089 C\n   *************\n   *************\n   ************* ===== Final Error Summary =====\n   ************* The following error categories occurred.  Consider correcting or noting.\n   ************* Nominally Unused Constructions\n   ************* ..The nominally unused constructions warning is provided to alert you to potential conditions that can cause\n   ************* ..extra time during simulation. Each construction is calculated by the algorithm indicated in the HeatBalanceAlgorithm\n   ************* ..object. You may remove the constructions indicated (when you use the DisplayExtraWarnings option).\n   *************\n   ************* EnergyPlus Warmup Error Summary. During Warmup: 0 Warning; 0 Severe Errors.\n   ************* EnergyPlus Sizing Error Summary. During Sizing: 3 Warning; 0 Severe Errors.\n   ************* EnergyPlus Completed Successfully-- 418951 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  6.51sec\n\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+   "file_paths" : 
+   [
+      "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1/generated_files",
+      "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-common-measures-0.12.3/lib/files",
+      "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-model-articulation-0.12.2/lib/files",
+      "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/openstudio-extension-0.9.7/lib/files",
+      "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-reopt-1.4.0/lib/files",
+      "./files",
+      "./weather",
+      "../../files",
+      "../../weather",
+      "./"
+   ],
+   "hash" : "5F0B5ED6",
+   "measure_paths" : 
+   [
+      "C:\\Program Files\\ladybug_tools\\resources\\measures",
+      "C:\\URBANopt-cli-1.4.0-rc1\\gems\\ruby\\3.2.0\\gems\\openstudio-common-measures-gem-0.13.0\\lib\\measures",
+      "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-common-measures-0.12.3/lib/measures",
+      "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/openstudio-model-articulation-0.12.2/lib/measures",
+      "C:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/ruby/3.2.0/gems/urbanopt-reporting-1.2.0/lib/measures",
+      "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/openstudio-extension-0.9.7/lib/measures",
+      "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-geojson-1.3.0/lib/measures",
+      "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-reopt-1.4.0/lib/measures",
+      "c:/URBANopt-cli-1.4.0-rc1/gems/ruby/3.2.0/gems/urbanopt-scenario-1.3.0/lib/measures"
+   ],
+   "name" : "1",
+   "run_directory" : "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1",
+   "run_options" : 
+   {
+      "preserve_run_dir" : true
+   },
+   "seed_file" : "D:\\simulation\\10_building_demo\\simulation\\osm\\1.osm",
+   "started_at" : "20261129T063720Z",
+   "steps" : 
+   [
+      {
+         "arguments" : 
+         {
+            "annual_historical_subregion" : "NEWE",
+            "annual_historical_year" : "2019",
+            "future_subregion" : "NEWEc",
+            "future_year" : "2026",
+            "hourly_historical_subregion" : "New England",
+            "hourly_historical_year" : "2019"
+         },
+         "measure_dir_name" : "add_ems_emissions_reporting",
+         "result" : 
+         {
+            "completed_at" : "20261129T063724Z",
+            "measure_class_name" : "AddEMSEmissionsReporting",
+            "measure_display_name" : "Add EMS to Report Emissions",
+            "measure_name" : "add_ems_emissions_reporting",
+            "measure_taxonomy" : "Equipment.Equipment Controls",
+            "measure_type" : "ModelMeasure",
+            "measure_uid" : "e8fe9153-5e70-4769-afa0-6da0045aa529",
+            "measure_version_id" : "186ed140-c7da-411f-bf36-87d862ecb885",
+            "measure_version_modified" : "20250801T143528Z",
+            "measure_xml_checksum" : "976EB6EB",
+            "started_at" : "20261129T063724Z",
+            "stderr" : "",
+            "stdout" : "",
+            "step_errors" : [],
+            "step_files" : [],
+            "step_info" : [],
+            "step_result" : "Success",
+            "step_values" : 
+            [
+               {
+                  "name" : "future_subregion",
+                  "value" : "NEWEc"
+               },
+               {
+                  "name" : "hourly_historical_subregion",
+                  "value" : "New England"
+               },
+               {
+                  "name" : "annual_historical_subregion",
+                  "value" : "NEWE"
+               },
+               {
+                  "name" : "future_year",
+                  "value" : "2026"
+               },
+               {
+                  "name" : "hourly_historical_year",
+                  "value" : "2019"
+               },
+               {
+                  "name" : "annual_historical_year",
+                  "value" : "2019"
+               }
+            ],
+            "step_warnings" : []
+         }
+      },
+      {
+         "arguments" : 
+         {
+            "charge_behavior" : "Business as Usual",
+            "chg_station_type" : "Typical Work",
+            "delay_type" : "Min Delay",
+            "ev_percent" : 0,
+            "ev_use_model_occupancy" : true
+         },
+         "measure_dir_name" : "add_ev_load",
+         "result" : 
+         {
+            "completed_at" : "20261129T063725Z",
+            "measure_class_name" : "AddEVLoad",
+            "measure_display_name" : "Add_EV_Load",
+            "measure_name" : "add_ev_load",
+            "measure_taxonomy" : "Equipment.Electric Equipment",
+            "measure_type" : "ModelMeasure",
+            "measure_uid" : "a23e0493-7357-48ca-b089-4d902efd6b50",
+            "measure_version_id" : "2d6e7c7b-d342-478c-b85a-262b092eccd8",
+            "measure_version_modified" : "20250801T143527Z",
+            "measure_xml_checksum" : "9A202986",
+            "started_at" : "20261129T063724Z",
+            "stderr" : "",
+            "stdout" : "",
+            "step_errors" : [],
+            "step_files" : [],
+            "step_info" : 
+            [
+               "charge key = 1",
+               "flex key = 1",
+               "charge station type = Typical Work",
+               "charge station key = 2",
+               "assumed occupancy = 0.005",
+               "model occupancy density = 0.001167818171677026",
+               " WDD schedule = [NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN]",
+               "multiplier (kW) = 0.0}"
+            ],
+            "step_result" : "Success",
+            "step_values" : 
+            [
+               {
+                  "name" : "delay_type",
+                  "value" : "Min Delay"
+               },
+               {
+                  "name" : "charge_behavior",
+                  "value" : "Business as Usual"
+               },
+               {
+                  "name" : "chg_station_type",
+                  "value" : "Typical Work"
+               },
+               {
+                  "name" : "ev_percent",
+                  "value" : 0.0
+               },
+               {
+                  "name" : "ev_use_model_occupancy",
+                  "value" : true
+               }
+            ],
+            "step_warnings" : []
+         }
+      },
+      {
+         "arguments" : 
+         {
+            "source_idf_path" : "D:\\simulation\\10_building_demo\\simulation\\mappers\\inject.idf"
+         },
+         "measure_dir_name" : "inject_idf",
+         "result" : 
+         {
+            "completed_at" : "20261129T063726Z",
+            "measure_class_name" : "InjectIDFObjects",
+            "measure_display_name" : "Inject IDF Objects",
+            "measure_name" : "inject_idf_objects",
+            "measure_taxonomy" : "Whole Building.Space Types",
+            "measure_type" : "EnergyPlusMeasure",
+            "measure_uid" : "f567dfbc-d280-4d68-b061-019ab2630cd0",
+            "measure_version_id" : "27bc8e62-185b-4670-b5ce-548ee42ec4e7",
+            "measure_version_modified" : "20210406T220305Z",
+            "measure_xml_checksum" : "A8BAB05F",
+            "started_at" : "20261129T063726Z",
+            "stderr" : "",
+            "stdout" : "",
+            "step_errors" : [],
+            "step_files" : [],
+            "step_final_condition" : "The final IDF file had 433 objects.",
+            "step_info" : [],
+            "step_initial_condition" : "The initial IDF file had 430 objects.",
+            "step_result" : "Success",
+            "step_values" : 
+            [
+               {
+                  "name" : "source_idf_path",
+                  "value" : "D:\\simulation\\10_building_demo\\simulation\\mappers\\inject.idf"
+               }
+            ],
+            "step_warnings" : []
+         }
+      },
+      {
+         "arguments" : 
+         {
+            "feature_id" : "1",
+            "feature_location" : "[-71.87661356837854, 42.26729713311476]",
+            "feature_name" : "1",
+            "feature_type" : "Building"
+         },
+         "measure_dir_name" : "default_feature_reports",
+         "result" : 
+         {
+            "completed_at" : "20261129T063802Z",
+            "measure_class_name" : "DefaultFeatureReports",
+            "measure_display_name" : "DefaultFeatureReports",
+            "measure_name" : "default_feature_reports",
+            "measure_taxonomy" : "Reporting.QAQC",
+            "measure_type" : "ReportingMeasure",
+            "measure_uid" : "9ee3135a-8070-4408-bfa1-b75fecf9dd4f",
+            "measure_version_id" : "5405e272-fbd5-4967-9398-2a16acb72ea3",
+            "measure_version_modified" : "20250808T214722Z",
+            "measure_xml_checksum" : "FB304155",
+            "started_at" : "20261129T063734Z",
+            "stderr" : "",
+            "stdout" : "",
+            "step_errors" : [],
+            "step_files" : 
+            [
+               "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1/003_default_feature_reports/default_feature_reports.csv",
+               "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1/003_default_feature_reports/default_feature_reports.json"
+            ],
+            "step_final_condition" : "Default Feature Reports generated successfully.",
+            "step_info" : 
+            [
+               "All timeseries: [\"Electricity:Facility\", \"ElectricityProduced:Facility\", \"NaturalGas:Facility\", \"Propane:Facility\", \"FuelOilNo2:Facility\", \"OtherFuels:Facility\", \"Cooling:Electricity\", \"Heating:Electricity\", \"InteriorLights:Electricity\", \"ExteriorLights:Electricity\", \"InteriorEquipment:Electricity\", \"ExteriorEquipment:Electricity\", \"Fans:Electricity\", \"Pumps:Electricity\", \"WaterSystems:Electricity\", \"HeatRejection:Electricity\", \"HeatRejection:NaturalGas\", \"Heating:NaturalGas\", \"Cooling:NaturalGas\", \"WaterSystems:NaturalGas\", \"InteriorEquipment:NaturalGas\", \"HeatRejection:Propane\", \"Heating:Propane\", \"WaterSystems:Propane\", \"InteriorEquipment:Propane\", \"HeatRejection:FuelOilNo2\", \"Heating:FuelOilNo2\", \"WaterSystems:FuelOilNo2\", \"InteriorEquipment:FuelOilNo2\", \"HeatRejection:OtherFuels\", \"Heating:OtherFuels\", \"WaterSystems:OtherFuels\", \"InteriorEquipment:OtherFuels\", \"DistrictCooling:Facility\", \"DistrictHeatingSteam:Facility\", \"DistrictHeatingWater:Facility\", \"District Cooling Chilled Water Rate\", \"District Cooling Mass Flow Rate\", \"District Cooling Inlet Temperature\", \"District Cooling Outlet Temperature\", \"District Heating Hot Water Rate\", \"District Heating Mass Flow Rate\", \"District Heating Inlet Temperature\", \"District Heating Outlet Temperature\", \"Cooling Coil Total Cooling Rate\", \"Heating Coil Heating Rate\", \"Future_Annual_Electricity_Emissions\", \"Future_Hourly_Electricity_Emissions\", \"Historical_Annual_Electricity_Emissions\", \"Historical_Hourly_Electricity_Emissions\", \"Future_Annual_Electricity_Emissions_Intensity\", \"Future_Hourly_Electricity_Emissions_Intensity\", \"Historical_Annual_Electricity_Emissions_Intensity\", \"Historical_Hourly_Electricity_Emissions_Intensity\", \"Natural_Gas_Emissions\", \"Natural_Gas_Emissions_Intensity\", \"Propane_Emissions\", \"Propane_Emissions_Intensity\", \"FuelOilNo2_Emissions\", \"FuelOilNo2_Emissions_Intensity\", \"Curtailed EV Power\", \"Daily EV Charge Energy Capacity\", \"EV Charge Ratio\", \"Total Charged EV Energy\", \"Total Curtailed EV Energy\", \"Total Scheduled EV Energy\", \"Emission Intensity Schedule Output\", \"EV Charging Effective Schedule\", \"EV Charging Original Schedule\", \"EV Charging Original Load\", \"Zone Thermal Comfort Fanger Model PMV\", \"Zone Thermal Comfort Fanger Model PPD\", \"Net Electric Energy\", \"Electricity:Facility Power\", \"ElectricityProduced:Facility Power\", \"Electricity:Facility Apparent Power\", \"ElectricityProduced:Facility Apparent Power\", \"Net Power\", \"Net Apparent Power\", \"Ice Thermal Storage End Fraction\", \"Cooling Coil Ice Thermal Storage End Fraction\"]",
+               "TIMESERIES: Electricity:Facility",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: Electricity:Facility AND key_value: ",
+               "First timeseries",
+               "TIMESERIES: ElectricityProduced:Facility",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: ElectricityProduced:Facility AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: NaturalGas:Facility",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: NaturalGas:Facility AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: Propane:Facility",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Propane:Facility AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: FuelOilNo2:Facility",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: FuelOilNo2:Facility AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: OtherFuels:Facility",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: OtherFuels:Facility AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Cooling:Electricity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Cooling:Electricity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Heating:Electricity",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: Heating:Electricity AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: InteriorLights:Electricity",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: InteriorLights:Electricity AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: ExteriorLights:Electricity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: ExteriorLights:Electricity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: InteriorEquipment:Electricity",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: InteriorEquipment:Electricity AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: ExteriorEquipment:Electricity",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: ExteriorEquipment:Electricity AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: Fans:Electricity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Fans:Electricity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Pumps:Electricity",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: Pumps:Electricity AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: WaterSystems:Electricity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: WaterSystems:Electricity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: HeatRejection:Electricity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: HeatRejection:Electricity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: HeatRejection:NaturalGas",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: HeatRejection:NaturalGas AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Heating:NaturalGas",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: Heating:NaturalGas AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: Cooling:NaturalGas",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Cooling:NaturalGas AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: WaterSystems:NaturalGas",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: WaterSystems:NaturalGas AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: InteriorEquipment:NaturalGas",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: InteriorEquipment:NaturalGas AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: HeatRejection:Propane",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: HeatRejection:Propane AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Heating:Propane",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Heating:Propane AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: WaterSystems:Propane",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: WaterSystems:Propane AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: InteriorEquipment:Propane",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: InteriorEquipment:Propane AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: HeatRejection:FuelOilNo2",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: HeatRejection:FuelOilNo2 AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Heating:FuelOilNo2",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Heating:FuelOilNo2 AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: WaterSystems:FuelOilNo2",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: WaterSystems:FuelOilNo2 AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: InteriorEquipment:FuelOilNo2",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: InteriorEquipment:FuelOilNo2 AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: HeatRejection:OtherFuels",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: HeatRejection:OtherFuels AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Heating:OtherFuels",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Heating:OtherFuels AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: WaterSystems:OtherFuels",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: WaterSystems:OtherFuels AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: InteriorEquipment:OtherFuels",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: InteriorEquipment:OtherFuels AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: DistrictCooling:Facility",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: DistrictCooling:Facility AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: DistrictHeatingSteam:Facility",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: DistrictHeatingSteam:Facility AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: DistrictHeatingWater:Facility",
+               "KEY VALUES: [\"\"]",
+               "!! TIMESERIES NAME: DistrictHeatingWater:Facility AND key_value: ",
+               "Is Initialized",
+               "TIMESERIES: District Cooling Chilled Water Rate",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Cooling Chilled Water Rate AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: District Cooling Mass Flow Rate",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Cooling Mass Flow Rate AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: District Cooling Inlet Temperature",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Cooling Inlet Temperature AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: District Cooling Outlet Temperature",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Cooling Outlet Temperature AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: District Heating Hot Water Rate",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Heating Hot Water Rate AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: District Heating Mass Flow Rate",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Heating Mass Flow Rate AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: District Heating Inlet Temperature",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Heating Inlet Temperature AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: District Heating Outlet Temperature",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: District Heating Outlet Temperature AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Cooling Coil Total Cooling Rate",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Cooling Coil Total Cooling Rate AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Heating Coil Heating Rate",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Heating Coil Heating Rate AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Future_Annual_Electricity_Emissions",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Future_Annual_Electricity_Emissions AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Future_Hourly_Electricity_Emissions",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Future_Hourly_Electricity_Emissions AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Historical_Annual_Electricity_Emissions",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Historical_Annual_Electricity_Emissions AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Historical_Hourly_Electricity_Emissions",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Historical_Hourly_Electricity_Emissions AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Future_Annual_Electricity_Emissions_Intensity",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Future_Annual_Electricity_Emissions_Intensity AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Future_Hourly_Electricity_Emissions_Intensity",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Future_Hourly_Electricity_Emissions_Intensity AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Historical_Annual_Electricity_Emissions_Intensity",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Historical_Annual_Electricity_Emissions_Intensity AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Historical_Hourly_Electricity_Emissions_Intensity",
+               "KEY VALUES: [\"EMS\"]",
+               "!! TIMESERIES NAME: Historical_Hourly_Electricity_Emissions_Intensity AND key_value: EMS",
+               "Is Initialized",
+               "TIMESERIES: Natural_Gas_Emissions",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Natural_Gas_Emissions AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Natural_Gas_Emissions_Intensity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Natural_Gas_Emissions_Intensity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Propane_Emissions",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Propane_Emissions AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Propane_Emissions_Intensity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Propane_Emissions_Intensity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: FuelOilNo2_Emissions",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: FuelOilNo2_Emissions AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: FuelOilNo2_Emissions_Intensity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: FuelOilNo2_Emissions_Intensity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Curtailed EV Power",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Curtailed EV Power AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Daily EV Charge Energy Capacity",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Daily EV Charge Energy Capacity AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: EV Charge Ratio",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: EV Charge Ratio AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Total Charged EV Energy",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Total Charged EV Energy AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Total Curtailed EV Energy",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Total Curtailed EV Energy AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Total Scheduled EV Energy",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Total Scheduled EV Energy AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Emission Intensity Schedule Output",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Emission Intensity Schedule Output AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: EV Charging Effective Schedule",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: EV Charging Effective Schedule AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: EV Charging Original Schedule",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: EV Charging Original Schedule AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: EV Charging Original Load",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: EV Charging Original Load AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Zone Thermal Comfort Fanger Model PMV",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Zone Thermal Comfort Fanger Model PMV AND key_value: ",
+               "Is NOT Initialized",
+               "SETTING UP NEW ARRAY FOR: Zone Thermal Comfort Fanger Model PMV",
+               "timeseries Zone Thermal Comfort Fanger Model PMV: hours out of bounds: 0.0",
+               "TIMESERIES: Zone Thermal Comfort Fanger Model PPD",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Zone Thermal Comfort Fanger Model PPD AND key_value: ",
+               "Is NOT Initialized",
+               "SETTING UP NEW ARRAY FOR: Zone Thermal Comfort Fanger Model PPD",
+               "timeseries Zone Thermal Comfort Fanger Model PPD: hours out of bounds: 0.0",
+               "TIMESERIES: Net Electric Energy",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Net Electric Energy AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Electricity:Facility Power",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Electricity:Facility Power AND key_value: ",
+               "Is NOT Initialized",
+               "timeseries_name: Electricity:Facility Power, key: Electricity:Facility",
+               "TIMESERIES: ElectricityProduced:Facility Power",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: ElectricityProduced:Facility Power AND key_value: ",
+               "Is NOT Initialized",
+               "timeseries_name: ElectricityProduced:Facility Power, key: ElectricityProduced:Facility",
+               "TIMESERIES: Electricity:Facility Apparent Power",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Electricity:Facility Apparent Power AND key_value: ",
+               "Is NOT Initialized",
+               "timeseries_name: Electricity:Facility Apparent Power, key: Electricity:Facility",
+               "TIMESERIES: ElectricityProduced:Facility Apparent Power",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: ElectricityProduced:Facility Apparent Power AND key_value: ",
+               "Is NOT Initialized",
+               "timeseries_name: ElectricityProduced:Facility Apparent Power, key: ElectricityProduced:Facility",
+               "TIMESERIES: Net Power",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Net Power AND key_value: ",
+               "Is NOT Initialized",
+               "Power calc",
+               "TIMESERIES: Net Apparent Power",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Net Apparent Power AND key_value: ",
+               "Is NOT Initialized",
+               "TIMESERIES: Ice Thermal Storage End Fraction",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Ice Thermal Storage End Fraction AND key_value: ",
+               "Is NOT Initialized",
+               "SETTING UP NEW ARRAY FOR: Ice Thermal Storage End Fraction",
+               "TIMESERIES: Cooling Coil Ice Thermal Storage End Fraction",
+               "KEY VALUES: []",
+               "!! TIMESERIES NAME: Cooling Coil Ice Thermal Storage End Fraction AND key_value: ",
+               "Is NOT Initialized",
+               "SETTING UP NEW ARRAY FOR: Cooling Coil Ice Thermal Storage End Fraction",
+               "new final_timeseries_names size: 82"
+            ],
+            "step_result" : "Success",
+            "step_values" : 
+            [
+               {
+                  "name" : "feature_id",
+                  "value" : "1"
+               },
+               {
+                  "name" : "feature_name",
+                  "value" : "1"
+               },
+               {
+                  "name" : "feature_type",
+                  "value" : "Building"
+               },
+               {
+                  "name" : "feature_location",
+                  "value" : "[-71.87661356837854, 42.26729713311476]"
+               },
+               {
+                  "name" : "reporting_frequency",
+                  "value" : "Timestep"
+               }
+            ],
+            "step_warnings" : 
+            [
+               "Query failed for Life-Cycle Cost Report and TableName='Present Value for Recurring, Nonrecurring and Energy Costs (Before Tax)' AND RowName='LCC_MAT - BUILDING - LIFE CYCLE COSTS' AND ColumnName='Cost'",
+               "Query failed for Packaged Ice Thermal Storage Capacity",
+               "Query failed for Ice Thermal Storage Capacity",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Total End Uses' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Total End Uses' AND ColumnName='District Heating'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Total End Uses' AND ColumnName='District Heating'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Heating' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Cooling' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Interior Lighting' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Exterior Lighting' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Interior Equipment' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Exterior Equipment' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Fans' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Pumps' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Heat Rejection' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Humidification' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Heat Recovery' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Water Systems' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Refrigeration' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Generators' AND ColumnName='Fuel Oil #2'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Heating' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Cooling' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Interior Lighting' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Exterior Lighting' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Interior Equipment' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Exterior Equipment' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Fans' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Pumps' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Heat Rejection' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Humidification' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Heat Recovery' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Water Systems' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Refrigeration' AND ColumnName='Steam'",
+               "Query failed for AnnualBuildingUtilityPerformanceSummary and TableName='End Uses' AND RowName='Generators' AND ColumnName='Steam'",
+               "Query failed for Economics Results Summary Report and TableName='Annual Cost' AND RowName='Cost' AND ColumnName='Total'",
+               "Query failed for Economics Results Summary Report and TableName='Annual Cost' AND RowName='Cost' AND ColumnName='Electric'",
+               "Query failed for Economics Results Summary Report and TableName='Annual Cost' AND RowName='Cost' AND ColumnName='Natural Gas'"
+            ]
+         }
+      },
+      {
+         "arguments" : 
+         {
+            "__SKIP__" : false
+         },
+         "measure_dir_name" : "export_time_series_modelica",
+         "result" : 
+         {
+            "completed_at" : "20261129T063803Z",
+            "measure_class_name" : "ExportTimeSeriesLoadsCSV",
+            "measure_display_name" : "ExportTimeSeriesLoadsCSV",
+            "measure_name" : "export_time_series_loads_csv",
+            "measure_taxonomy" : "Reporting.QAQC",
+            "measure_type" : "ReportingMeasure",
+            "measure_uid" : "9fcf6116-c2eb-43d6-93f0-e1bdd822f768",
+            "measure_version_id" : "8bd4bc8e-f597-47f9-82b9-044a06977bb1",
+            "measure_version_modified" : "20240716T175207Z",
+            "measure_xml_checksum" : "9BF1E6AC",
+            "started_at" : "20261129T063802Z",
+            "stderr" : "",
+            "stdout" : "",
+            "step_errors" : [],
+            "step_files" : 
+            [
+               "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1/004_export_time_series_modelica/building_loads.csv"
+            ],
+            "step_info" : [],
+            "step_result" : "Success",
+            "step_values" : 
+            [
+               {
+                  "name" : "hhw_loop_name",
+                  "value" : "hot"
+               },
+               {
+                  "name" : "chw_loop_name",
+                  "value" : "chilled"
+               },
+               {
+                  "name" : "dec_places_mass_flow",
+                  "value" : 3
+               },
+               {
+                  "name" : "dec_places_temp",
+                  "value" : 1
+               }
+            ],
+            "step_warnings" : 
+            [
+               "No chilled water loop found. If one is expected, make sure the chilled water loop name argument provides a string present in its name."
+            ]
+         }
+      },
+      {
+         "arguments" : 
+         {
+            "__SKIP__" : false
+         },
+         "measure_dir_name" : "export_modelica_loads",
+         "result" : 
+         {
+            "completed_at" : "20261129T063804Z",
+            "measure_class_name" : "ExportModelicaLoads",
+            "measure_display_name" : "Export Modelica Loads",
+            "measure_name" : "export_modelica_loads",
+            "measure_taxonomy" : "Reporting.QAQC",
+            "measure_type" : "ReportingMeasure",
+            "measure_uid" : "7051db01-2e55-4223-b5b5-fee615b68dd0",
+            "measure_version_id" : "e682f518-4785-4917-802e-600023816cc3",
+            "measure_version_modified" : "20240108T225410Z",
+            "measure_xml_checksum" : "2C8A3EEF",
+            "started_at" : "20261129T063803Z",
+            "stderr" : "",
+            "stdout" : "",
+            "step_errors" : [],
+            "step_files" : 
+            [
+               "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1/005_export_modelica_loads/building_loads.csv",
+               "D:/simulation/10_building_demo/simulation/run/honeybee_scenario/1/005_export_modelica_loads/modelica.mos"
+            ],
+            "step_info" : [],
+            "step_result" : "Success",
+            "step_values" : 
+            [
+               {
+                  "name" : "energyplus_runtime",
+                  "units" : "sec",
+                  "value" : 6.5099999999999998
+               },
+               {
+                  "name" : "peak_cooling_load",
+                  "units" : "W",
+                  "value" : -75218.100000000006
+               },
+               {
+                  "name" : "peak_heating_load",
+                  "units" : "W",
+                  "value" : 33728.400000000001
+               },
+               {
+                  "name" : "peak_water_heating",
+                  "units" : "W",
+                  "value" : 1506.5
+               }
+            ],
+            "step_warnings" : []
+         }
+      }
+   ],
+   "updated_at" : "20261129T063807Z",
+   "weather_file" : "D:\\simulation\\10_building_demo\\weather file\\USA_MA_Worcester.Rgnl.AP.725100_TMY3.epw"
+}

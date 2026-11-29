@@ -1,0 +1,245 @@
+Shadowing Combinations
+..Solar Distribution=FullExteriorWithReflectionsFromExteriorSurfaces
+..In the following, only the first 10 reference surfaces will be shown.
+..But all surfaces are used in the calculations.
+==================================
+Surface=8_FLOOR1_ROOM1..FACE1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE17
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE1_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE1_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE10 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE10_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE10_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE11 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE12
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE11_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE11_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE12 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE11
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE12_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE12_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=8_FLOOR1_ROOM1..FACE15
+..Surface=8_FLOOR1_ROOM1..FACE16
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE13_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE13_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=8_FLOOR1_ROOM1..FACE15
+..Surface=8_FLOOR1_ROOM1..FACE16
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE14_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE14_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=8_FLOOR1_ROOM1..FACE13
+..Surface=8_FLOOR1_ROOM1..FACE14
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE15_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE15_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE16 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=8_FLOOR1_ROOM1..FACE13
+..Surface=8_FLOOR1_ROOM1..FACE14
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE16_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE16_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE17 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=3
+..Surface=8_FLOOR1_ROOM1..FACE1
+..Surface=8_FLOOR1_ROOM1..FACE18
+..Surface=8_FLOOR1_ROOM1..FACE19
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE17_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE17_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE18 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE17
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE18_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE18_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE19 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE17
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE19_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE19_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE2_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE2_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE3 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE4
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE3_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE3_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE3
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE4_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE4_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE5 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE6
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE5_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE5_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE5
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE6_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE6_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE7_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE7_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE8_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE8_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=1
+..Surface=8_FLOOR1_ROOM1..FACE8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=8_FLOOR1_ROOM1..FACE9_GLZ0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE9_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=8_FLOOR1_ROOM1..FACE20 is used as Receiving Surface in calculations and is non-convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0

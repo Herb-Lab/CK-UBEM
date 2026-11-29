@@ -1,0 +1,51 @@
+{
+  "AddEMSEmissionsReporting" : 
+  {
+    "annual_historical_subregion" : "NEWE",
+    "annual_historical_year" : "2019",
+    "applicable" : true,
+    "future_subregion" : "NEWEc",
+    "future_year" : "2026",
+    "hourly_historical_subregion" : "New England",
+    "hourly_historical_year" : "2019"
+  },
+  "AddEVLoad" : 
+  {
+    "applicable" : true,
+    "charge_behavior" : "Business as Usual",
+    "chg_station_type" : "Typical Work",
+    "delay_type" : "Min Delay",
+    "ev_percent" : 0.0,
+    "ev_use_model_occupancy" : true
+  },
+  "DefaultFeatureReports" : 
+  {
+    "applicable" : true,
+    "feature_id" : "6",
+    "feature_location" : "[-71.87941430065563, 42.26708993421761]",
+    "feature_name" : "6",
+    "feature_type" : "Building",
+    "reporting_frequency" : "Timestep"
+  },
+  "ExportModelicaLoads" : 
+  {
+    "applicable" : true,
+    "energyplus_runtime" : 5.7400000000000002,
+    "peak_cooling_load" : -93984.0,
+    "peak_heating_load" : 44167.900000000001,
+    "peak_water_heating" : 2015.3
+  },
+  "ExportTimeSeriesLoadsCSV" : 
+  {
+    "applicable" : true,
+    "chw_loop_name" : "chilled",
+    "dec_places_mass_flow" : 3,
+    "dec_places_temp" : 1,
+    "hhw_loop_name" : "hot"
+  },
+  "InjectIDFObjects" : 
+  {
+    "applicable" : true,
+    "source_idf_path" : "D:\\simulation\\10_building_demo\\simulation\\mappers\\inject.idf"
+  }
+}

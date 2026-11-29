@@ -1,0 +1,138 @@
+Warn: Bundle activated but ENV['BUNDLE_WITHOUT'] is not set
+Info: Setting BUNDLE_WITHOUT to 'test'
+Resolving dependencies...
+[ruby] <Error> Error activating gem :/ruby/3.2.0/specifications/rake-13.2.1.gemspec
+[ruby] <Error> Error activating gem :/ruby/3.2.0/specifications/multipart-post-2.4.1.gemspec
+[ruby] <Error> Error activating gem :/ruby/3.2.0/specifications/faraday-multipart-1.2.0.gemspec
+[ruby] <Error> Error activating gem :/ruby/3.2.0/specifications/osut-0.8.0.gemspec
+[ruby] <Error> Error activating gem :/ruby/3.2.0/specifications/tbd-3.5.0.gemspec
+[ruby] <Error> Error activating gem :/ruby/3.2.0/specifications/openstudio-standards-0.8.5.gemspec
+2026-11-29 01:37:26 -0500: plant loop name SHW Loop Default_District_SHW
+Power Conversion: to convert kWh to kW values will be divided by 1.0
+ *********timeseries_name = Electricity:Facility******************
+ *********timeseries_name = ElectricityProduced:Facility******************
+ *********timeseries_name = NaturalGas:Facility******************
+ *********timeseries_name = Propane:Facility******************
+ *********timeseries_name = FuelOilNo2:Facility******************
+ *********timeseries_name = OtherFuels:Facility******************
+ *********timeseries_name = Cooling:Electricity******************
+ *********timeseries_name = Heating:Electricity******************
+ *********timeseries_name = InteriorLights:Electricity******************
+ *********timeseries_name = ExteriorLights:Electricity******************
+ *********timeseries_name = InteriorEquipment:Electricity******************
+ *********timeseries_name = ExteriorEquipment:Electricity******************
+ *********timeseries_name = Fans:Electricity******************
+ *********timeseries_name = Pumps:Electricity******************
+ *********timeseries_name = WaterSystems:Electricity******************
+ *********timeseries_name = HeatRejection:Electricity******************
+ *********timeseries_name = HeatRejection:NaturalGas******************
+ *********timeseries_name = Heating:NaturalGas******************
+ *********timeseries_name = Cooling:NaturalGas******************
+ *********timeseries_name = WaterSystems:NaturalGas******************
+ *********timeseries_name = InteriorEquipment:NaturalGas******************
+ *********timeseries_name = HeatRejection:Propane******************
+ *********timeseries_name = Heating:Propane******************
+ *********timeseries_name = WaterSystems:Propane******************
+ *********timeseries_name = InteriorEquipment:Propane******************
+ *********timeseries_name = HeatRejection:FuelOilNo2******************
+ *********timeseries_name = Heating:FuelOilNo2******************
+ *********timeseries_name = WaterSystems:FuelOilNo2******************
+ *********timeseries_name = InteriorEquipment:FuelOilNo2******************
+ *********timeseries_name = HeatRejection:OtherFuels******************
+ *********timeseries_name = Heating:OtherFuels******************
+ *********timeseries_name = WaterSystems:OtherFuels******************
+ *********timeseries_name = InteriorEquipment:OtherFuels******************
+ *********timeseries_name = DistrictCooling:Facility******************
+ *********timeseries_name = DistrictHeatingSteam:Facility******************
+ *********timeseries_name = DistrictHeatingWater:Facility******************
+ *********timeseries_name = District Cooling Chilled Water Rate******************
+ *********timeseries_name = District Cooling Mass Flow Rate******************
+ *********timeseries_name = District Cooling Inlet Temperature******************
+ *********timeseries_name = District Cooling Outlet Temperature******************
+ *********timeseries_name = District Heating Hot Water Rate******************
+ *********timeseries_name = District Heating Mass Flow Rate******************
+ *********timeseries_name = District Heating Inlet Temperature******************
+ *********timeseries_name = District Heating Outlet Temperature******************
+ *********timeseries_name = Cooling Coil Total Cooling Rate******************
+ *********timeseries_name = Heating Coil Heating Rate******************
+ *********timeseries_name = Future_Annual_Electricity_Emissions******************
+ *********timeseries_name = Future_Hourly_Electricity_Emissions******************
+ *********timeseries_name = Historical_Annual_Electricity_Emissions******************
+ *********timeseries_name = Historical_Hourly_Electricity_Emissions******************
+ *********timeseries_name = Future_Annual_Electricity_Emissions_Intensity******************
+ *********timeseries_name = Future_Hourly_Electricity_Emissions_Intensity******************
+ *********timeseries_name = Historical_Annual_Electricity_Emissions_Intensity******************
+ *********timeseries_name = Historical_Hourly_Electricity_Emissions_Intensity******************
+ *********timeseries_name = Natural_Gas_Emissions******************
+ *********timeseries_name = Natural_Gas_Emissions_Intensity******************
+ *********timeseries_name = Propane_Emissions******************
+ *********timeseries_name = Propane_Emissions_Intensity******************
+ *********timeseries_name = FuelOilNo2_Emissions******************
+ *********timeseries_name = FuelOilNo2_Emissions_Intensity******************
+ *********timeseries_name = Curtailed EV Power******************
+ *********timeseries_name = Daily EV Charge Energy Capacity******************
+ *********timeseries_name = EV Charge Ratio******************
+ *********timeseries_name = Total Charged EV Energy******************
+ *********timeseries_name = Total Curtailed EV Energy******************
+ *********timeseries_name = Total Scheduled EV Energy******************
+ *********timeseries_name = Emission Intensity Schedule Output******************
+ *********timeseries_name = EV Charging Effective Schedule******************
+ *********timeseries_name = EV Charging Original Schedule******************
+ *********timeseries_name = EV Charging Original Load******************
+ *********timeseries_name = Zone Thermal Comfort Fanger Model PMV******************
+ *********timeseries_name = Zone Thermal Comfort Fanger Model PPD******************
+ *********timeseries_name = Net Electric Energy******************
+ *********timeseries_name = Electricity:Facility Power******************
+ *********timeseries_name = ElectricityProduced:Facility Power******************
+ *********timeseries_name = Electricity:Facility Apparent Power******************
+ *********timeseries_name = ElectricityProduced:Facility Apparent Power******************
+ *********timeseries_name = Net Power******************
+ *********timeseries_name = Net Apparent Power******************
+ *********timeseries_name = Ice Thermal Storage End Fraction******************
+ *********timeseries_name = Cooling Coil Ice Thermal Storage End Fraction******************
+####### available_ts = ["DistrictHeatingWater:Facility", "Electricity:Facility", "Enclosure Windows Total Transmitted Solar Radiation Energy", "Exterior Equipment Electricity Energy", "ExteriorEquipment:Electricity", "Facility Net Purchased Electricity Energy", "Facility Total Produced Electricity Energy", "Fan Electricity Energy", "Fans:Electricity", "Future_Annual_Electricity_Emissions", "Future_Annual_Electricity_Emissions_Intensity", "Future_Hourly_Electricity_Emissions", "Future_Hourly_Electricity_Emissions_Intensity", "Heating Coil Electricity Energy", "Heating Coil Heating Rate", "Heating:Electricity", "Heating:EnergyTransfer", "Historical_Annual_Electricity_Emissions", "Historical_Annual_Electricity_Emissions_Intensity", "Historical_Hourly_Electricity_Emissions", "Historical_Hourly_Electricity_Emissions_Intensity", "InteriorEquipment:Electricity", "InteriorLights:Electricity", "Pump Electricity Energy", "Pumps:Electricity", "Site Mains Water Temperature", "Site Outdoor Air Drybulb Temperature", "Site Outdoor Air Relative Humidity", "Water Heater DistrictHeatingWater Rate", "Water Heater Total Demand Heat Transfer Rate", "Water Use Equipment Heating Energy", "Water:Facility", "WaterSystems:DistrictHeatingWater", "WaterSystems:EnergyTransfer", "WaterSystems:Water", "Zone Air Relative Humidity", "Zone Cooling Setpoint Not Met Time", "Zone Electric Equipment Electricity Energy", "Zone Heating Setpoint Not Met Time", "Zone Infiltration Total Heat Gain Energy", "Zone Infiltration Total Heat Loss Energy", "Zone Lights Electricity Energy", "Zone Mean Air Temperature", "Zone Mean Radiant Temperature", "Zone Operative Temperature", "Zone People Total Heating Energy", "Zone Predicted Sensible Load to Setpoint Heat Transfer Rate"]
+2026-11-29 01:37:55 -0500: Starting to process Timeseries data
+2026-11-29 01:37:56 -0500: Starting to process Timeseries data
+2026-11-29 01:37:57 -0500: Executing query for Site Outdoor Air Drybulb Temperature
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Site Outdoor Air Drybulb Temperature
+2026-11-29 01:37:57 -0500: Executing query for Site Outdoor Air Relative Humidity
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Site Outdoor Air Relative Humidity
+2026-11-29 01:37:57 -0500: Executing query for Heating:Electricity
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Heating:Electricity
+2026-11-29 01:37:57 -0500: Executing query for Heating:NaturalGas
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: No time series for Heating:NaturalGas:... defaulting to 0
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Heating:NaturalGas
+2026-11-29 01:37:57 -0500: Executing query for Cooling:Electricity
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: No time series for Cooling:Electricity:... defaulting to 0
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Cooling:Electricity
+2026-11-29 01:37:57 -0500: Executing query for Electricity:Facility
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Electricity:Facility
+2026-11-29 01:37:57 -0500: Executing query for Gas:Facility
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: No time series for Gas:Facility:... defaulting to 0
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Gas:Facility
+2026-11-29 01:37:57 -0500: Executing query for Heating:EnergyTransfer
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Heating:EnergyTransfer
+2026-11-29 01:37:57 -0500: Executing query for Water Heater Total Demand Heat Transfer Rate
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Water Heater Total Demand Heat Transfer Rate
+2026-11-29 01:37:57 -0500: Executing query for Zone Predicted Sensible Load to Setpoint Heat Transfer Rate
+2026-11-29 01:37:57 -0500: Iterating over timeseries
+2026-11-29 01:37:57 -0500: Appending column to data
+2026-11-29 01:37:57 -0500: Finished extracting Zone Predicted Sensible Load to Setpoint Heat Transfer Rate

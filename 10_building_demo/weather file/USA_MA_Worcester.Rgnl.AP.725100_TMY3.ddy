@@ -1,0 +1,67 @@
+Site:Location,
+  Worcester Rgnl AP,
+  42.267,      !Latitude
+  -71.883,     !Longitude
+  -5.0,     !Time Zone
+  300.0;       !Elevation
+
+SizingPeriod:DesignDay,
+  Worcester Rgnl AP Heating Design Day 99.6% Condns DB,        !- Name
+  1,                                                           !- Month
+  21,                                                          !- Day of Month
+  WinterDesignDay,                                             !- Day Type
+  -16.7,                                                       !- Max Dry-Bulb Temp {C}
+  0,                                                           !- Daily Dry-Bulb Temp Range {C}
+  DefaultMultipliers,                                          !- Dry-Bulb Temp Range Modifier Type
+  ,                                                            !- Dry-Bulb Temp Range Modifier Schedule Name
+  Wetbulb,                                                     !- Humidity Condition Type
+  -16.7,                                                       !- Wetbulb/Dewpoint at Max Dry-Bulb {C}
+  ,                                                            !- Humidity Indicating Day Schedule Name
+  ,                                                            !- Humidity Ratio at Maximum Dry-Bulb {kgWater/kgDryAir}
+  ,                                                            !- Enthalpy at Maximum Dry-Bulb {J/kg}
+  ,                                                            !- Daily Wet-Bulb Temperature Range {deltaC}
+  97815.0,                                                     !- Barometric Pressure {Pa}
+  7.1,                                                         !- Wind Speed {m/s}
+  318,                                                         !- Wind Direction {Degrees; N=0, S=180}
+  No,                                                          !- Rain {Yes/No}
+  No,                                                          !- Snow on ground {Yes/No}
+  No,                                                          !- Daylight Savings Time Indicator {Yes/No}
+  ASHRAEClearSky,                                              !- Solar Model Indicator
+  ,                                                            !- Beam Solar Day Schedule Name
+  ,                                                            !- Diffuse Solar Day Schedule Name
+  ,                                                            !- ASHRAE Clear Sky Beam Optical Depth (taub)
+  ,                                                            !- ASHRAE Clear Sky Diffuse Optical Depth (taud)
+  0.0;                                                         !- Clearness (0.0 to 1.2)
+
+
+
+SizingPeriod:DesignDay,
+  Worcester Rgnl AP Cooling Design Day 0.4% Condns DB=>MWB,    !- Name
+  7,                                                           !- Month
+  21,                                                          !- Day of Month
+  SummerDesignDay,                                             !- Day Type
+  29.4,                                                        !- Max Dry-Bulb Temp {C}
+  9.3,                                                         !- Daily Dry-Bulb Temp Range {C}
+  DefaultMultipliers,                                          !- Dry-Bulb Temp Range Modifier Type
+  ,                                                            !- Dry-Bulb Temp Range Modifier Schedule Name
+  Wetbulb,                                                     !- Humidity Condition Type
+  21.1,                                                        !- Wetbulb/Dewpoint at Max Dry-Bulb {C}
+  ,                                                            !- Humidity Indicating Day Schedule Name
+  ,                                                            !- Humidity Ratio at Maximum Dry-Bulb {kgWater/kgDryAir}
+  ,                                                            !- Enthalpy at Maximum Dry-Bulb {J/kg}
+  ,                                                            !- Daily Wet-Bulb Temperature Range {deltaC}
+  97815.0,                                                     !- Barometric Pressure {Pa}
+  3.6,                                                         !- Wind Speed {m/s}
+  270,                                                         !- Wind Direction {Degrees; N=0, S=180}
+  No,                                                          !- Rain {Yes/No}
+  No,                                                          !- Snow on ground {Yes/No}
+  No,                                                          !- Daylight Savings Time Indicator {Yes/No}
+  ASHRAEClearSky,                                              !- Solar Model Indicator
+  ,                                                            !- Beam Solar Day Schedule Name
+  ,                                                            !- Diffuse Solar Day Schedule Name
+  ,                                                            !- ASHRAE Clear Sky Beam Optical Depth (taub)
+  ,                                                            !- ASHRAE Clear Sky Diffuse Optical Depth (taud)
+  1.0;                                                         !- Clearness (0.0 to 1.2)
+
+
+

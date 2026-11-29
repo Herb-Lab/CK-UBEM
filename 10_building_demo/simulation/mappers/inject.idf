@@ -1,0 +1,14 @@
+Output:Variable,
+ *,                        !- key value
+ District Cooling Water Rate, !- name
+ Timestep;                 !- frequency
+
+Output:Variable,
+ *,                        !- key value
+ District Heating Water Rate, !- name
+ Timestep;                 !- frequency
+
+Output:Variable,
+ *,                        !- key value
+ Water Heater DistrictHeatingWater Rate, !- name
+ Timestep;                 !- frequency

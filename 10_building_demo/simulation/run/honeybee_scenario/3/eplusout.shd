@@ -1,0 +1,1105 @@
+Shadowing Combinations
+..Solar Distribution=FullExteriorWithReflectionsFromExteriorSurfaces
+..In the following, only the first 10 reference surfaces will be shown.
+..But all surfaces are used in the calculations.
+==================================
+Surface=1_FLOOR1_0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=20
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=11
+..Surface=1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=3_FLOOR1_ROOM1..FACE1
+..Surface=3_FLOOR1_ROOM1..FACE16
+..Surface=3_FLOOR1_ROOM1..FACE2
+..Surface=3_FLOOR1_ROOM1..FACE3
+..Surface=3_FLOOR1_ROOM1..FACE4
+..Surface=3_FLOOR1_ROOM1..FACE5
+..Surface=3_FLOOR1_ROOM1..FACE6
+..Surface=3_FLOOR1_ROOM1..FACE8
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=9
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_10 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_10 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=19
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=7
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=3_FLOOR1_ROOM1..FACE1
+..Surface=3_FLOOR1_ROOM1..FACE16
+..Surface=3_FLOOR1_ROOM1..FACE2
+..Surface=3_FLOOR1_ROOM1..FACE3
+..Surface=3_FLOOR1_ROOM1..FACE5
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=9
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_3 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=9
+..Surface=3_FLOOR1_ROOM1..FACE1
+..Surface=3_FLOOR1_ROOM1..FACE12
+..Surface=3_FLOOR1_ROOM1..FACE13
+..Surface=3_FLOOR1_ROOM1..FACE14
+..Surface=3_FLOOR1_ROOM1..FACE15
+..Surface=3_FLOOR1_ROOM1..FACE16
+..Surface=3_FLOOR1_ROOM1..FACE2
+..Surface=3_FLOOR1_ROOM1..FACE3
+..Surface=3_FLOOR1_ROOM1..FACE5
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_3 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=11
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=19
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_5 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_5 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=19
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=18
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_7
+..Surface=1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=16
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_9
+..Surface=3_FLOOR1_ROOM1..FACE1
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=Mir-1_FLOOR1_6
+..Surface=1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=18
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_9
+..Surface=3_FLOOR1_ROOM1..FACE1
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=1_FLOOR1_9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-1_FLOOR1_9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=20
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=40
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=22
+..Surface=1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=GROUND_1_FLOOR1_2
+..Surface=Mir-GROUND_1_FLOOR1_3
+..Surface=3_FLOOR1_ROOM1..FACE1
+..Surface=3_FLOOR1_ROOM1..FACE16
+..Surface=3_FLOOR1_ROOM1..FACE2
+..Surface=3_FLOOR1_ROOM1..FACE3
+..Surface=3_FLOOR1_ROOM1..FACE4
+..Surface=3_FLOOR1_ROOM1..FACE5
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=18
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_10 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_10 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=38
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=14
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-GROUND_1_FLOOR1_0
+..Surface=GROUND_1_FLOOR1_1
+..Surface=3_FLOOR1_ROOM1..FACE1
+..Surface=3_FLOOR1_ROOM1..FACE16
+..Surface=3_FLOOR1_ROOM1..FACE2
+..Surface=3_FLOOR1_ROOM1..FACE3
+..Surface=3_FLOOR1_ROOM1..FACE5
+..Surface=GROUND_3_FLOOR1_ROOM1..FACE1
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=18
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_3 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=18
+..Surface=3_FLOOR1_ROOM1..FACE1
+..Surface=3_FLOOR1_ROOM1..FACE12
+..Surface=3_FLOOR1_ROOM1..FACE13
+..Surface=3_FLOOR1_ROOM1..FACE14
+..Surface=3_FLOOR1_ROOM1..FACE15
+..Surface=3_FLOOR1_ROOM1..FACE16
+..Surface=3_FLOOR1_ROOM1..FACE2
+..Surface=3_FLOOR1_ROOM1..FACE3
+..Surface=3_FLOOR1_ROOM1..FACE5
+..Surface=GROUND_3_FLOOR1_ROOM1..FACE1
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_3 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=22
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=38
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_5 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_5 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=38
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=36
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_7
+..Surface=1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=GROUND_1_FLOOR1_8
+..Surface=Mir-GROUND_1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=32
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=Mir-1_FLOOR1_6
+..Surface=1_FLOOR1_7
+..Surface=Mir-GROUND_1_FLOOR1_6
+..Surface=GROUND_1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=36
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_1_FLOOR1_9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=Mir-GROUND_1_FLOOR1_9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=40
+..Surface=Mir-1_FLOOR1_0
+..Surface=Mir-1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_2
+..Surface=Mir-1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=12
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE1_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE1_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE10 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE10_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE10_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE11 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE11_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE11_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE12 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=3
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE12_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE12_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=3
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE13_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE13_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE14_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE14_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE15_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE15_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE16 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=12
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE16_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE16_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=13
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE2_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE2_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE3 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=11
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE3_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE3_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=8
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=3_FLOOR1_ROOM1..FACE5
+..Surface=3_FLOOR1_ROOM1..FACE8
+..Surface=3_FLOOR1_ROOM1..FACE9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE4_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE4_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE5 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=12
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE5_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE5_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=5
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE6_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE6_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=2
+..Surface=3_FLOOR1_ROOM1..FACE8
+..Surface=3_FLOOR1_ROOM1..FACE9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE7_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE7_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=8
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=3_FLOOR1_ROOM1..FACE4
+..Surface=3_FLOOR1_ROOM1..FACE7
+..Surface=3_FLOOR1_ROOM1..FACE9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE8_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE8_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=8
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=3_FLOOR1_ROOM1..FACE4
+..Surface=3_FLOOR1_ROOM1..FACE7
+..Surface=3_FLOOR1_ROOM1..FACE8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=3_FLOOR1_ROOM1..FACE9_GLZ0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE9_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=3_FLOOR1_ROOM1..FACE17 is used as Receiving Surface in calculations and is non-convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=24
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE1_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE1_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE10 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE10_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE10_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE11 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE11_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE11_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE12 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=6
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=GROUND_1_FLOOR1_3
+..Surface=Mir-GROUND_1_FLOOR1_4
+..Surface=Mir-GROUND_1_FLOOR1_5
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE12_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE12_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE13 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=6
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=GROUND_1_FLOOR1_3
+..Surface=Mir-GROUND_1_FLOOR1_4
+..Surface=Mir-GROUND_1_FLOOR1_5
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE13_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE13_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE14 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=10
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=GROUND_1_FLOOR1_3
+..Surface=Mir-GROUND_1_FLOOR1_4
+..Surface=Mir-GROUND_1_FLOOR1_5
+..Surface=Mir-GROUND_1_FLOOR1_6
+..Surface=Mir-GROUND_1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE14_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE14_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE15 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=10
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=GROUND_1_FLOOR1_3
+..Surface=Mir-GROUND_1_FLOOR1_4
+..Surface=Mir-GROUND_1_FLOOR1_5
+..Surface=Mir-GROUND_1_FLOOR1_6
+..Surface=Mir-GROUND_1_FLOOR1_7
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE15_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE15_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE16 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=24
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE16_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE16_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=26
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE2_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE2_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE3 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=22
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE3_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE3_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE4 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=16
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+..Surface=GROUND_1_FLOOR1_1
+..Surface=Mir-GROUND_1_FLOOR1_10
+..Surface=Mir-GROUND_1_FLOOR1_8
+..Surface=Mir-GROUND_1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE4_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE4_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE5 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=24
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=1_FLOOR1_2
+..Surface=1_FLOOR1_3
+..Surface=Mir-1_FLOOR1_4
+..Surface=Mir-1_FLOOR1_5
+..Surface=Mir-1_FLOOR1_6
+..Surface=Mir-1_FLOOR1_7
+..Surface=Mir-1_FLOOR1_8
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE5_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE5_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE6 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=10
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+..Surface=GROUND_1_FLOOR1_1
+..Surface=Mir-GROUND_1_FLOOR1_10
+..Surface=Mir-GROUND_1_FLOOR1_8
+..Surface=Mir-GROUND_1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE6_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE6_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE7 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=4
+..Surface=3_FLOOR1_ROOM1..FACE8
+..Surface=3_FLOOR1_ROOM1..FACE9
+..Surface=GROUND_3_FLOOR1_ROOM1..FACE8
+..Surface=GROUND_3_FLOOR1_ROOM1..FACE9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE7_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE7_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE8 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=16
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+..Surface=GROUND_1_FLOOR1_1
+..Surface=Mir-GROUND_1_FLOOR1_10
+..Surface=Mir-GROUND_1_FLOOR1_8
+..Surface=Mir-GROUND_1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE8_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE8_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE9 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=16
+..Surface=Mir-1_FLOOR1_0
+..Surface=1_FLOOR1_1
+..Surface=Mir-1_FLOOR1_10
+..Surface=Mir-1_FLOOR1_8
+..Surface=Mir-1_FLOOR1_9
+..Surface=Mir-GROUND_1_FLOOR1_0
+..Surface=GROUND_1_FLOOR1_1
+..Surface=Mir-GROUND_1_FLOOR1_10
+..Surface=Mir-GROUND_1_FLOOR1_8
+..Surface=Mir-GROUND_1_FLOOR1_9
+Number of back surfaces=0
+Number of receiving sub surfaces=1
+....Surface=GROUND_3_FLOOR1_ROOM1..FACE9_GLZ0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE9_GLZ0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=GROUND_3_FLOOR1_ROOM1..FACE17 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
